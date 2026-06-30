@@ -1,5 +1,6 @@
-## Hi there 👋
+## Hi I'm Abris 👋
 
+I'm a second year CS student from Vienna. 
 <!--
 **mezoabris/mezoabris** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
